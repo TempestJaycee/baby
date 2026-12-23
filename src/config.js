@@ -284,7 +284,7 @@ export const siteConfig = {
         id: "reason-3",
         title: "Your Little Quirks",
         reason:
-          "[Placeholder] Replace with one adorable habit she has — like stealing your hoodie or humming while cooking.",
+          "I really love whenever i gave you food, your reaction is priceless",
         tag: "Reason 03",
       },
       {
@@ -320,13 +320,14 @@ export const siteConfig = {
     buttonLabel: "Open Love Letter",
     greeting: "Dearest [NAME],",
     paragraphs: [
-      "Happy birthday to the girl who makes every ordinary Tuesday feel like something worth celebrating.",
-      "[Placeholder Paragraph 2] Add a specific memory from this past year that you cherish — maybe a quiet night in, a funny moment, or how proud you are of something she worked hard for.",
-      "Thank you for your patience, your warmth, your silliness, and every single moment you've shared with me since [DATE].",
-      "I hope this year wraps you in gentle mornings, loud laughter, dreams coming true, and all the love you give so effortlessly to everyone else.",
+      "Happy birthday to the girl who makes every ordinary day feel like something worth celebrating.",
+      "I'm really proud of your achievements, malaki man yan or maliit, it worth celebrating and im really amazed how you can actually pull somethng off lalo na sa mga ginagawa mo like crafting and all, im so so so proud of you baby and i will always be. I hope you never forget how capable, talented, and wonderful you are. I hope you continue to see in yourself the same things that I see in you, even on days when you doubt yourself.",
+      "Thank you for your patience, your warmth, your silliness, and every single moment you've shared with me since the day i meet you and we become one and i promise you baby, kapag nanalo ako sa buhay, pangako kamay mo parin ang hahawakan ko.",
+      "I want to be there for every version of you, through your happiest days and even the days when things don't go as planned. I want to witness your growth, celebrate your victories, comfort you through your struggles, and remind you that you never have to figure everything out alone. I'll always be one of the people cheering for you, even for the smallest things that make you happy.",
+      "And if there's one thing I hope you carry with you every day, it's the reminder that you are loved, appreciated, and cherished more than words could ever explain. I'm so lucky to have you, baby, and I hope I get to celebrate many more birthdays with you.",
     ],
     signOff: "Forever yours,",
-    signature: "[YOUR NAME]",
+    signature: "Jaycee",
     postscript: "P.S. Don't forget to check the coupons right below ♡",
   },
 
@@ -396,7 +397,7 @@ export const siteConfig = {
     buttonLabel: "Tap for Your Final Surprise",
     title: "I Love You More Than Words, [NAME]",
     message:
-      "[Placeholder Final Note] Thank you for being my favorite person, my best friend, and my happiest chapter. Happy Birthday — today and every day, I'm cheering for you and holding your hand.",
+      "Thank you for being my favorite person, my best friend, and my happiest chapter. Happy Birthday — today and every day, I'm cheering for you and holding your hand.",
     signature: "With all my love, [YOUR NAME] ♡",
   },
 
