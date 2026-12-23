@@ -101,7 +101,7 @@ export const siteConfig = {
         date: "September 23, 2026 • Chapter 01",
         title: "The Day of our first encounter",
         story:
-          "Replace this with the story of how you met — what she was wearing, the funny thing that happened, or the moment you realized you couldn't stop smiling around her.",
+          "Funny thing, our very first encounter was so unexpected. You were complaining about the game, while I was just there, staring at you, thinking about how beautiful this complainer was.",
         location: "KDM Dasma Branch",
         photo: "/photos/first.png",
       },
@@ -110,7 +110,7 @@ export const siteConfig = {
         date: "October 4, 2026 • Chapter 02",
         title: "Our First Date",
         story:
-          "Write about your first real date together! Where did you go, what did you eat, and why did the hours fly by in five minutes?",
+          "Our first date, i was really nervous and the only thing i can think about is i got the courage to even ask you out. But im happy i did what i did.",
         location: "SM Dasmariñas",
         photo: "/photos/secondd.png",
       },
@@ -119,7 +119,7 @@ export const siteConfig = {
         date: "November 15, 2026 • Chapter 03",
         title: "Our First Little Adventure",
         story:
-          "Maybe a road trip, getting caught in the rain, a concert, or staying up way too late talking about everything and nothing.",
+          "Our first long ride ever, and it was so memorable because im with you",
         location: "Tagaytay City",
         photo: "/photos/third.png",
       },
@@ -212,7 +212,7 @@ export const siteConfig = {
         lng: 120.95666502210804,
         date: "October 4, 2026",
         message:
-          "Placeholder note: The exact spot where everything started and my heart forgot how to act normal.",
+          "SM Dasmarinas, where our first date happened. And I felt like I'm the luckiest guy in the world.",
         photo: "/photos/secondd.png",
       },
       {
@@ -222,7 +222,7 @@ export const siteConfig = {
         lng: 120.95908947683476,
         date: "October 7, 2026",
         message:
-          "Placeholder note: Still remember laughing over dessert and pretending we weren't nervous.",
+          "Our official Date and it was one of the most memorable moments of my life.",
         photo: "/photos/map2.png",
       },
       {
@@ -232,7 +232,7 @@ export const siteConfig = {
         lng: 120.96110681710654,
         date: "October 28, 2026",
         message:
-          "Placeholder note: Holding hands under the trees while the sun went down.",
+          "Our little random date same place, same person, much love",
         photo: "/photos/map4.png",
       },
       {
@@ -242,7 +242,7 @@ export const siteConfig = {
         lng: 121.02197658162531,
         date: "November 15, 2026",
         message:
-          "Placeholder note: Our little comfort corner whenever we need a breather from the world.",
+          "One of the best day of my life, riding with you to somewhere special for someone special.",
         photo: "/photos/map6.png",
       },
     ],
