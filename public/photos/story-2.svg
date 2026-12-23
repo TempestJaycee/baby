@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFDCE7"/>
+      <stop offset="100%" stop-color="#FFF9FA"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <circle cx="140" cy="110" r="90" fill="#EC5B89" opacity="0.12"/>
+  <circle cx="680" cy="490" r="120" fill="#EC5B89" opacity="0.14"/>
+  <circle cx="650" cy="120" r="55" fill="#EC5B89" opacity="0.10"/>
+  <g transform="translate(400,245)">
+    <path d="M0 48 C-48 16 -82 -14 -82 -44 C-82 -68 -63 -86 -40 -86 C-22 -86 -8 -76 0 -62 C8 -76 22 -86 40 -86 C63 -86 82 -68 82 -44 C82 -14 48 16 0 48 Z" fill="#EC5B89" opacity="0.22"/>
+    <path d="M0 32 C-34 8 -58 -12 -58 -33 C-58 -50 -44 -63 -28 -63 C-15 -63 -5 -55 0 -45 C5 -55 15 -63 28 -63 C44 -63 58 -50 58 -33 C58 -12 34 8 0 32 Z" fill="#EC5B89" opacity="0.88"/>
+  </g>
+  <text x="400" y="355" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#8B2D4E" font-weight="bold">Chapter 02</text>
+  <text x="400" y="395" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" fill="#5C1B33">First Date Photo</text>
+  <rect x="230" y="430" width="340" height="40" rx="20" fill="#FFFFFF" opacity="0.88"/>
+  <text x="400" y="456" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#9E4B6A">Placeholder: public/photos/story-2.jpg</text>
+</svg>

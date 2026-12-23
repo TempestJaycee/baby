@@ -1,0 +1,164 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --font-script: "Dancing Script", cursive;
+  --font-hand: "Caveat", cursive;
+  --font-body: "Nunito", ui-rounded, system-ui, -apple-system, sans-serif;
+
+  --color-cream: #fff9fa;
+  --color-cream-warm: #fff3f6;
+  --color-blush: #ffe4ec;
+  --color-blush-deep: #ffc7d9;
+  --color-rose-soft: #f99bb8;
+  --color-rose: #ec5b89;
+  --color-rose-deep: #d63c70;
+  --color-berry: #5c1b33;
+  --color-berry-soft: #7f2c4b;
+  --color-berry-muted: #9e4b6a;
+  --color-champagne: #f6c177;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+    color: var(--color-berry);
+    background-color: var(--color-cream);
+    overflow-x: clip;
+    -webkit-tap-highlight-color: rgba(236, 91, 137, 0.16);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    overflow-x: clip;
+    background:
+      radial-gradient(circle at 12% 10%, rgba(255, 228, 236, 0.85) 0%, transparent 45%),
+      radial-gradient(circle at 88% 22%, rgba(255, 214, 228, 0.6) 0%, transparent 40%),
+      radial-gradient(circle at 50% 75%, rgba(255, 240, 244, 0.9) 0%, transparent 55%),
+      #fff9fa;
+    color: var(--color-berry);
+  }
+}
+
+.font-script {
+  font-family: var(--font-script);
+}
+
+.font-hand {
+  font-family: var(--font-hand);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+/* Soft dreamy card surface */
+.dreamy-card {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(249, 155, 184, 0.35);
+  box-shadow:
+    0 14px 36px -12px rgba(214, 60, 112, 0.16),
+    0 4px 12px -4px rgba(92, 27, 51, 0.06);
+  backdrop-filter: blur(8px);
+}
+
+/* 3D flip card helpers */
+.flip-perspective {
+  perspective: 1100px;
+}
+
+.flip-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flip-inner {
+    transition: transform 0.01ms;
+  }
+}
+
+.flip-inner.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.flip-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.flip-face-back {
+  transform: rotateY(180deg);
+}
+
+/* Native <dialog> modal scroll-containment & backdrop styling */
+dialog:modal {
+  overscroll-behavior: contain;
+  margin: auto;
+  border: none;
+  padding: 0;
+  background: transparent;
+  max-width: min(94vw, 720px);
+  max-height: 92dvh;
+  overflow: visible;
+}
+
+dialog::backdrop {
+  background: rgba(58, 15, 32, 0.65);
+  backdrop-filter: blur(6px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Custom Leaflet heart pin cleanup */
+.custom-heart-marker {
+  background: transparent;
+  border: none;
+}
+
+.leaflet-container {
+  font-family: var(--font-body);
+  z-index: 1;
+}
+
+/* Coupon perforated edge */
+.coupon-divider {
+  border-top: 2px dashed rgba(236, 91, 137, 0.35);
+}
+
+@media (min-width: 640px) {
+  .coupon-divider-vertical {
+    border-left: 2px dashed rgba(236, 91, 137, 0.35);
+  }
+}
+
+/* Flicker for cake candle flames */
+@keyframes flame-flicker {
+  0%, 100% {
+    transform: translateX(-50%) scale(1) rotate(-2deg);
+    opacity: 0.96;
+  }
+  50% {
+    transform: translateX(-50%) scale(1.08, 0.94) rotate(2deg);
+    opacity: 1;
+  }
+}
+
+.candle-flame {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: flame-flicker 1.2s ease-in-out infinite;
+  }
+}
